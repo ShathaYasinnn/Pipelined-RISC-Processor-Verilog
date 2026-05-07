@@ -1,0 +1,13 @@
+[Version]
+Version=15.0
+[Designs]
+architectureproject=.\ArchitectureProject\ArchitectureProject.adf
+[Browser]
+sort=order
+mode=asc
+[Order]
+order=1
+[Expand]
+architectureproject=1
+[Settings]
+Active=architectureproject
